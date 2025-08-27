@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Поле поиска -->
+    <EditText
+        android:id="@+id/editTextSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Поиск по названию" />
+
+    <!-- Поле для минимальной цены -->
+    <EditText
+        android:id="@+id/editTextMinPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        android:hint="Мин. цена" />
+
+    <!-- Поле для максимальной цены -->
+    <EditText
+        android:id="@+id/editTextMaxPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="numberDecimal"
+        android:hint="Макс. цена" />
+
+    <!-- Чекбокс "Только дороже 50" -->
+    <CheckBox
+        android:id="@+id/checkBoxShowExpensive"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Только дороже 50" />
+
+    <!-- Кнопка применить фильтр -->
+    <Button
+        android:id="@+id/buttonApplyFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Применить фильтр" />
+
+    <!-- Кнопка "Добавить товар" -->
+    <Button
+        android:id="@+id/addProductButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Добавить товар"
+        android:layout_marginTop="8dp" />
+
+    <!-- Список товаров (RecyclerView) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

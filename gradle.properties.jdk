@@ -1,0 +1,4 @@
+# Настройки для запуска с JDK 17
+org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8 -XX:+UseParallelGC -Djdk.module.illegalAccess=deny
+org.gradle.java.home=C:\\Program Files\\Java\\jdk-17
+android.jlink.disable=true 
